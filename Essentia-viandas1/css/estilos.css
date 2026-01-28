@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f6f6f4;
+  color: #2b2b2b;
+}
+
+header {
+  position: relative;
+}
+
+header img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+}
+
+header h1 {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 42px;
+  letter-spacing: 4px;
+  background: rgba(0,0,0,0.45);
+  padding: 15px 40px;
+  border-radius: 40px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 50px;
+}
+
+.menu-card {
+  text-decoration: none;
+  color: inherit;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.menu-card h2 {
+  text-align: center;
+  padding: 25px;
+  font-size: 22px;
+}
+
+.titulo {
+  text-align: center;
+  font-size: 34px;
+  margin: 50px 20px;
+}
+
+.plato {
+  max-width: 900px;
+  margin: 50px auto;
+  background: white;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.plato img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+}
+
+.info {
+  padding: 35px;
+}
+
+.info h2 {
+  font-size: 26px;
+  margin-top: 0;
+}
+
+.info p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+table {
+  width: 100%;
+  margin-top: 25px;
+  border-collapse: collapse;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.volver {
+  display: block;
+  text-align: center;
+  margin: 60px;
+  text-decoration: none;
+  font-weight: 500;
+  color: #444;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25d366;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+
+
+
+
